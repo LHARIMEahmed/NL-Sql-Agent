@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE
+.vscode/
+
+# User-specific settings
+*.sln.docstates
+
+# Sensitive configuration
+appsettings.Development.json

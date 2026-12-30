@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "dgSpecHash": "acwr+AJc3sE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore\\2.3.12\\microsoft.aspnetcore.2.3.12.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.mvc\\2.3.12\\microsoft.aspnetcore.mvc.2.3.12.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.mvc.razor.extensions\\2.3.0\\microsoft.aspnetcore.mvc.razor.extensions.2.3.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.razor.design\\2.3.0\\microsoft.aspnetcore.razor.design.2.3.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.razor.language\\2.3.0\\microsoft.aspnetcore.razor.language.2.3.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.aspnetcore.server.kestrel.https\\2.3.11\\microsoft.aspnetcore.server.kestrel.https.2.3.11.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\1.1.0\\microsoft.codeanalysis.analyzers.1.1.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.codeanalysis.common\\2.8.2\\microsoft.codeanalysis.common.2.8.2.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.codeanalysis.csharp\\2.8.2\\microsoft.codeanalysis.csharp.2.8.2.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.codeanalysis.razor\\2.3.0\\microsoft.codeanalysis.razor.2.3.0.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.11\\microsoft.entityframeworkcore.10.0.11.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.11\\microsoft.entityframeworkcore.abstractions.10.0.11.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.11\\microsoft.entityframeworkcore.analyzers.10.0.11.nupkg.sha512",
+    "C:\\Users\\ahmed\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "projectPath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "libraryId": "Microsoft.AspNetCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.Mvc will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "projectPath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "libraryId": "Microsoft.AspNetCore.Mvc",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ahmed\\source\\repos\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent\\NaturalLanguageSqlAgent.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

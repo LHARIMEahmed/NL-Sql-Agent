@@ -1,0 +1,6 @@
+@NaturalLanguageSqlAgent_HostAddress = http://localhost:5017
+
+GET {{NaturalLanguageSqlAgent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

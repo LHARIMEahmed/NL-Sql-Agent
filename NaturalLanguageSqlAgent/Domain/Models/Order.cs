@@ -1,0 +1,12 @@
+﻿namespace NaturalLanguageSqlAgent.Domain.Models
+{
+    public class Order
+    {
+        public int Id { get; set; }
+        public int CustomerId { get; set; }
+        public Customer Customer { get; set; } = null!;
+        public string ProductName { get; set; } = "";
+        public decimal Amount { get; set; }
+        public DateTime CreatedAt { get; set; }
+    }
+}
